@@ -1,146 +1,41 @@
-🛡️ Phishing Detection
-📌 Overview
+Phishing Detection
 
-This project is a Phishing Detection System implemented as a Chrome Extension that helps users identify whether a website is legitimate or phishing.
-The system analyzes URLs, logos, QR codes, and hidden steganographic data, combining machine learning and rule-based techniques to improve detection accuracy.
+This project presents a Phishing Detection System implemented as a Chrome Extension designed to help users determine whether a website is legitimate or malicious. The system combines machine learning and rule-based security techniques to analyze multiple indicators such as website URLs, logos, QR codes, and hidden steganographic data, thereby improving detection accuracy and robustness. The core prediction engine is built using a Random Forest classifier, which evaluates extracted features from URLs and visual elements to classify websites as phishing or legitimate. To strengthen detection, the system integrates blacklist verification for known malicious domains and a steganography-based hash matching mechanism to detect hidden malicious information embedded within images. Additionally, the extension supports QR code analysis, allowing users to scan QR codes and evaluate the embedded URLs using the same multi-layered detection pipeline. The Chrome Extension provides a real-time interface where users can input URLs, analyze web pages, or scan QR codes, after which the system extracts features, performs blacklist checks, verifies steganographic hashes, and generates a final prediction indicating whether the website is safe or phishing.
 
-The core prediction engine is built using a Random Forest classifier, enhanced with blacklist verification and steganography-based hash matching, making the system robust against modern phishing attacks.
+Key Highlights:
 
-🚀 Features
+URL-based phishing detection using a Random Forest classifier
 
-🔍 URL-based phishing detection using Machine Learning
+Feature extraction including URL structure, domain analysis, HTTPS usage, and suspicious keywords
 
-🧠 Random Forest classifier for prediction
+Logo verification to detect brand impersonation
 
-🖼️ Logo verification to identify brand impersonation
+Blacklist-based domain verification for immediate threat detection
 
-🚫 Blacklist checking against known malicious domains
+Steganography-based hash extraction and comparison for hidden malicious data
 
-🔐 Steganography-based hash matching for hidden malicious data
+QR code scanning and URL analysis support
 
-📷 QR Code scanning support to detect phishing URLs embedded in QR codes
+Real-time phishing detection through a Chrome Extension interface
 
-🌐 Chrome Extension interface for real-time analysis
+Output Classification:
 
-🏗️ System Architecture
-Chrome Extension (Frontend)
-        |
-        v
-Feature Extraction
-(URL, Logo, QR, Hash)
-        |
-        v
-Machine Learning Model (Random Forest)
-        |
-        v
-Blacklist + Steganography Verification
-        |
-        v
-Prediction Output (Legitimate / Phishing)
+Legitimate Website
 
-🧠 Machine Learning Model
+Phishing Website
 
-Algorithm Used: Random Forest Classifier
+Future Enhancements:
 
-Why Random Forest?
+Deep learning models for improved phishing detection accuracy
 
-Handles high-dimensional feature sets
+Real-time and dynamic blacklist updates
 
-Resistant to overfitting
-
-Provides better accuracy for classification problems like phishing detection
-
-Features Used:
-
-URL length and structure
-
-Presence of suspicious keywords
-
-Domain and subdomain analysis
-
-HTTPS usage
-
-Logo similarity indicators
-
-Hash comparison results from steganography
-
-🔐 Steganography Module
-
-The system checks for hidden data embedded inside images using steganographic techniques.
-
-Workflow:
-
-Extract hidden hash from the image
-
-Compare extracted hash with known malicious hashes
-
-If a match is found, the website is flagged as phishing
-
-This helps detect advanced phishing attacks that hide malicious payloads inside images or logos.
-
-📷 QR Code Detection
-
-Scans QR codes embedded in websites or uploaded by users
-
-Extracts the URL from the QR code
-
-Runs the extracted URL through:
-
-Machine Learning classifier
-
-Blacklist verification
-
-Feature-based analysis
-
-🚫 Blacklist Verification
-
-The extension cross-checks URLs against a predefined blacklist of known phishing and malicious domains.
-If a match is found, the site is immediately marked as unsafe without ML prediction.
-
-🧩 Chrome Extension
-Key Components:
-
-Popup UI: Accepts URL / QR / image input
-
-Background Script: Handles API calls and processing
-
-Content Script: Extracts page-related data (URL, logo)
-
-Backend (ML Model): Processes features and returns prediction
-
-▶️ How It Works
-
-User inputs a URL / scans a QR code / analyzes a website
-
-Features are extracted from the URL and logo
-
-Blacklist is checked
-
-Steganographic hash is verified
-
-Random Forest model predicts legitimacy
-
-Result is displayed to the user
-
-📊 Output
-
-✅ Legitimate Website
-
-⚠️ Phishing Website
-
-📈 Future Enhancements
-
-Deep Learning-based phishing detection
-
-Real-time blacklist updates
-
-Browser support beyond Chrome
+Support for additional web browsers
 
 Cloud-based inference for scalability
 
-Improved logo similarity detection using CNNs
+Advanced logo similarity detection using CNNs
 
-👨‍💻 Author
-
-[Divya j ]
-Phishing Detection System using Machine Learning.
+Author:
+Divya J
+Phishing Detection System using Machine Learning
