@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>QR Scanner - Phishing Detector</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 24px; text-align: center; }
+    video { max-width: 100%; width: 480px; border: 1px solid #ccc; border-radius: 6px; }
+    #status { margin-top: 12px; font-size: 15px; word-break: break-all; }
+  </style>
+</head>
+<body>
+  <h1>Scan a QR code</h1>
+  <video id="cam" autoplay playsinline muted></video>
+  <div id="status">Point the camera at a QR code.</div>
+  <script src="vendor/jsQR.js"></script>
+  <script src="src/whitelist.js"></script>
+  <script src="src/scan.js"></script>
+</body>
+</html>

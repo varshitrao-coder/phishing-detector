@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Node
+node_modules/
+
+# Third-party library downloaded locally (see extension/vendor/README.md)
+extension/vendor/jsQR.js
+
+# Generated / local files
+*_modified.*
+*.crx
+*.pem
+*.zip
+.DS_Store
+Thumbs.db

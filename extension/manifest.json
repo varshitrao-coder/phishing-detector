@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Phishing Detector",
+  "version": "1.1",
+  "description": "Warns about untrusted sites using a domain whitelist, logo hash verification and QR code checks.",
+  "action": {
+    "default_title": "Phishing Detector",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["src/whitelist.js", "src/content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
