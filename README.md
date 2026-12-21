@@ -1,5 +1,10 @@
 # Phishing Detector: Chrome Extension
 
+![JavaScript](https://img.shields.io/badge/JavaScript-ES2020-f7df1e)
+![Chrome](https://img.shields.io/badge/Chrome-Manifest%20V3-4285f4)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![Tests](https://img.shields.io/badge/tests-node%20%7C%20pytest-brightgreen)
+
 A Manifest V3 Chrome extension that warns you when a page or a QR code may be a phishing attempt. It uses a **whitelist** approach. Each trusted site is listed with its domain and the SHA-256 hash of its official logo. On every page the extension checks for punycode or homoglyph domains, checks that the host is on the whitelist, and checks that the page shows the real logo, byte for byte. A cloned page on a lookalike domain fails the domain check. A page with a swapped or subtly edited logo, even with one pixel changed, fails the hash check. A built-in QR scanner applies the same whitelist to links inside QR codes before you open them.
 
 ## Features
